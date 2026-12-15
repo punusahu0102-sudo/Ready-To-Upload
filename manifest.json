@@ -1,0 +1,24 @@
+{
+  "name": "Ready To Upload — Photo & Document Preparation",
+  "short_name": "ReadyToUpload",
+  "description": "100% Client-Side In-Browser Photo Resizer, Signature Cropper, and Target KB Document Compressor.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "orientation": "any",
+  "categories": [
+    "utilities",
+    "productivity",
+    "photo"
+  ],
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
